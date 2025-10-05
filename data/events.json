@@ -1,0 +1,56 @@
+[
+  {
+    "id": "1",
+    "name": "Reggae Sumfest 2024",
+    "date": "2024-07-15",
+    "location": "Catherine Hall, Montego Bay, Jamaica",
+    "description": "Jamaica's premier reggae and dancehall festival featuring the biggest names in Caribbean music. A week-long celebration of culture, music, and unity.",
+    "status": "upcoming",
+    "image": "/placeholder.svg?height=400&width=600"
+  },
+  {
+    "id": "2",
+    "name": "One Love Peace Concert",
+    "date": "2024-04-22",
+    "location": "National Stadium, Kingston, Jamaica",
+    "description": "Annual tribute to Bob Marley's message of peace and unity, featuring performances by his children and contemporary reggae artists.",
+    "status": "upcoming",
+    "image": "/placeholder.svg?height=400&width=600"
+  },
+  {
+    "id": "3",
+    "name": "Dancehall Queen Competition",
+    "date": "2024-03-08",
+    "location": "Mas Camp, Kingston, Jamaica",
+    "description": "International dancehall competition celebrating the art of dance and female empowerment in Caribbean culture.",
+    "status": "upcoming",
+    "image": "/placeholder.svg?height=400&width=600"
+  },
+  {
+    "id": "4",
+    "name": "Rebel Salute 2024",
+    "date": "2024-01-13",
+    "location": "Grizzly's Plantation Cove, St. Ann, Jamaica",
+    "description": "Conscious reggae festival promoting positive messages, healthy living, and spiritual awareness through music.",
+    "status": "past",
+    "image": "/placeholder.svg?height=400&width=600"
+  },
+  {
+    "id": "5",
+    "name": "Shaggy & Friends Benefit Concert",
+    "date": "2024-01-06",
+    "location": "Jamaica House, Hope Gardens, Kingston",
+    "description": "Annual charity concert supporting the Bustamante Hospital for Children, featuring Shaggy and international guest artists.",
+    "status": "past",
+    "image": "/placeholder.svg?height=400&width=600"
+  },
+  {
+    "id": "6",
+    "name": "Sting 2023",
+    "date": "2023-12-26",
+    "location": "Jamworld Entertainment Centre, Portmore, Jamaica",
+    "description": "Boxing Day dancehall extravaganza known for its high-energy performances and surprise guest appearances.",
+    "status": "past",
+    "image": "/placeholder.svg?height=400&width=600"
+  }
+]

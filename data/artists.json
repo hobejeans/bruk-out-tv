@@ -1,0 +1,50 @@
+[
+  {
+    "id": "1",
+    "name": "Damian Marley",
+    "description": "Youngest son of reggae legend Bob Marley, known for his conscious lyrics and innovative fusion of reggae with hip-hop elements.",
+    "image": "/placeholder.svg?height=300&width=300"
+  },
+  {
+    "id": "2",
+    "name": "Shenseea",
+    "description": "Rising dancehall queen from Jamaica, known for her versatile style blending dancehall, pop, and R&B influences.",
+    "image": "/placeholder.svg?height=300&width=300"
+  },
+  {
+    "id": "3",
+    "name": "Koffee",
+    "description": "Grammy-winning reggae artist from Jamaica, bringing fresh energy to the genre with her unique blend of reggae, dancehall, and acoustic elements.",
+    "image": "/placeholder.svg?height=300&width=300"
+  },
+  {
+    "id": "4",
+    "name": "Popcaan",
+    "description": "Dancehall superstar known for his melodic flow and international collaborations, representing the new generation of Jamaican music.",
+    "image": "/placeholder.svg?height=300&width=300"
+  },
+  {
+    "id": "5",
+    "name": "Chronixx",
+    "description": "Leading figure in the reggae revival movement, known for his conscious lyrics and traditional reggae sound with modern production.",
+    "image": "/placeholder.svg?height=300&width=300"
+  },
+  {
+    "id": "6",
+    "name": "Spice",
+    "description": "The Queen of Dancehall, known for her bold lyrics, colorful performances, and empowering messages for women in the genre.",
+    "image": "/placeholder.svg?height=300&width=300"
+  },
+  {
+    "id": "7",
+    "name": "Josey Wales",
+    "description": "A veteran dancehall deejay known for his storytelling and commentary on Jamaican life.",
+    "image": "/placeholder.svg?height=300&width=300"
+  },
+  {
+    "id": "8",
+    "name": "Brigadier Jerry",
+    "description": "A pioneering reggae deejay, known for his cultural and spiritual lyrics.",
+    "image": "/placeholder.svg?height=300&width=300"
+  }
+]
